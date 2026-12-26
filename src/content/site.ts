@@ -33,7 +33,7 @@ const intro: IntroPart[][] = [
 ]
 
 export const site = {
-  url: process.env.NEXT_PUBLIC_SITE_URL || "https://sreeman.vylee.xyz",
+  url: process.env.NEXT_PUBLIC_SITE_URL || "https://sreemanreddy.com",
   name: "Sreeman Reddy",
   handle: "@sreemangg",
   email: "contact@sreemanreddy.com",
